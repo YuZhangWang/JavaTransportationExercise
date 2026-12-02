@@ -30,7 +30,7 @@
 | 原始目录 | `Java/13TransportationExercise` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaTransportationExercise`](https://github.com/YuZhangWang/JavaTransportationExercise) |
-| 配套博客 | [Transportation Exercise](https://yuzhang.wang/project-java-transportation-exercise/) |
+| 配套博客 | [Transportation Exercise](https://yuzhang.wang/288-java-transportation-exercise/) |
 
 ## 目录结构
 
@@ -130,7 +130,7 @@ public class Aircraft implements Transport
 
 ## 相关文章
 
-- 博客文章：[Transportation Exercise](https://yuzhang.wang/project-java-transportation-exercise/)
+- 博客文章：[Transportation Exercise](https://yuzhang.wang/288-java-transportation-exercise/)
 - GitHub 仓库：[JavaTransportationExercise](https://github.com/YuZhangWang/JavaTransportationExercise)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
